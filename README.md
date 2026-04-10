@@ -18,8 +18,8 @@ Mostly here so I don't lose my configs and keymaps
 ### Rotary Encoders
 Two rotary encoders with **custom 3D-printed top mounts** — one on each half. The encoder placement and layer-aware mapping was heavily inspired by [this video by Joe Scotto](https://www.youtube.com/watch?v=2YKcasiAyxs), which does an excellent job showing how to cut, wire, and configure rotary encoders for QMK - I simply adapted it 2X.
 
-The 3D-printed mounts I designed specifically for this keyboard with it's top-case layout. It's probably not applicable to all lily58 kb's, but it worked for me.
-It should work with all standard EC11 rotary encoders; simply add a nut to the underside of the mount to keep in place.
+The 3D-printed mounts I designed specifically for this keyboard with it's top-case layout. It's probably not applicable to all lily58 kb's, but it worked for me. <br/>
+It should work with all standard EC11 rotary encoders; simply add a nut to the top of the mount to keep in place.
 
 I originally wanted to implement a trackpad like this [reddit user did](https://www.reddit.com/r/olkb/comments/1bkikow/lily58_with_cirque_trackpad_and_096_inch_vertical/), but found the size, placement, and use case fairly limited. I also burned a solenoid in trying to solder it on so /shrug 
 
