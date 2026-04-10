@@ -1,8 +1,8 @@
  # 🌸 lily58-split-rotary
 
-A feature-rich QMK keymap, and useful configs, for the **Lily58 split keyboard** running on an RP2040 microcontroller. 
-This is my personal setup which I use across multiple OS's for gaming and development, complete with some dev-specific QoL configs
-This keyboard was my introduction to QMK, split-keyboards, dual OLED's, and rotary encoders (alongside custom designing + printing mounts for them).
+A feature-rich QMK keymap, and useful configs, for the **Lily58 split keyboard** running on an RP2040 microcontroller. <br/>
+This is my personal setup which I use across multiple OS's for gaming and development, complete with some dev-specific QoL configs <br/>
+This keyboard was my introduction to QMK, split-keyboards, dual OLED's, and rotary encoders (alongside custom designing + printing mounts for them)<br/>
 
 Mostly here so I don't lose my configs and keymaps
 
